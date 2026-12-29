@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed background for Android adaptive maskable safe zone -->
+  <rect width="512" height="512" fill="#F7F3EA"/>
+  <!-- Core logo constrained well inside central 72% safe area (~72px padding each side) -->
+  <g transform="translate(96,96) scale(0.625)">
+    <rect x="0" y="0" width="512" height="512" rx="64" fill="#FFFDF8" stroke="#2B2823" stroke-width="24"/>
+    <line x1="171" y1="0" x2="171" y2="512" stroke="#2B2823" stroke-width="14"/>
+    <line x1="341" y1="0" x2="341" y2="512" stroke="#2B2823" stroke-width="14"/>
+    <line x1="0" y1="171" x2="512" y2="171" stroke="#2B2823" stroke-width="14"/>
+    <line x1="0" y1="341" x2="512" y2="341" stroke="#2B2823" stroke-width="14"/>
+    <rect x="178" y="178" width="156" height="156" fill="#DCE5F2"/>
+    <g font-family="Georgia, 'Noto Serif SC', serif" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <text x="86" y="88" font-size="108" fill="#1F2320">9</text>
+      <text x="426" y="88" font-size="108" fill="#1F2320">4</text>
+      <text x="256" y="258" font-size="116" fill="#2B4C7E">5</text>
+      <text x="86" y="428" font-size="108" fill="#1F2320">2</text>
+    </g>
+    <rect x="380" y="380" width="88" height="88" rx="14" fill="none" stroke="#B83B30" stroke-width="12"/>
+    <text x="424" y="425" font-family="'Noto Serif SC', Georgia, serif" font-weight="700" font-size="54" text-anchor="middle" dominant-baseline="central" fill="#B83B30">砚</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "砚纸数独",
+  "description": "纸墨典雅风的响应式数独应用，含每日一练月度打卡日历、经典与杀手数独各四难度500题动态更新题库、实时笼子求和校验及可定制棋盘配色与填写提醒。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
